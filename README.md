@@ -4,6 +4,8 @@ English | [简体中文](README.zh-CN.md)
 
 Lightweight DAG orchestration for Pi codemode.
 
+meguru是我写着玩的，对任务没有任何帮助，大多数情况下模型不会调用它TwT
+
 ## Install
 
 Enable the `codemode` tool in Pi first. This extension does nothing without it.
