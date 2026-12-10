@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 Lightweight DAG orchestration for Pi codemode.
 
-meguru是我写着玩的，对任务没有任何帮助，大多数情况下模型不会调用它UwU
+I wrote meguru for fun. It doesn't help with tasks at all, and most of the time the model won't even use it UwU
 
 ## Install
 
